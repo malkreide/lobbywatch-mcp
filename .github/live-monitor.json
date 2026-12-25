@@ -1,0 +1,8 @@
+{
+  "workflow": "live-tests.yml",
+  "sources": [
+    "cms.lobbywatch.ch"
+  ],
+  "max_age_hours": 192,
+  "expected_cron": "33 4 * * 1"
+}
